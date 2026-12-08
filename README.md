@@ -20,7 +20,10 @@ This is a sketch, not a census. Each segment lists a handful of illustrative
 players, not every company in it, and a company often spans more than one
 box (a frontier lab shipping its own harness and consumer agent, a payments
 protocol vendor also doing identity). Inclusion is a judgement call made
-2026-11-09 (updated 2026-11-20 to add PAP/Poppy, v1.0 since 14 Nov), not a ranking.
+2026-11-09, not a ranking. Last market sweep: 2026-12-08; changed entries
+were checked against sources, some unchanged ones only lightly. Where a
+company has been bought or a product renamed, the label shows the current name
+and owner; deals announced but not closed are left under the existing name.
 
 It deliberately stays shallow on protocols — that detail (A2A, AP2, MCP, x402
 and the rest, with adoption evidence and capability-level ratings) already
@@ -90,7 +93,7 @@ Any headless Chromium works. For example, with Chrome on macOS:
 
 ```bash
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless \
-  --hide-scrollbars --force-device-scale-factor=2 --window-size=1500,1565 \
+  --hide-scrollbars --force-device-scale-factor=2 --window-size=1500,2060 \
   --screenshot=market-map.png file://$PWD/index.html
 ```
 

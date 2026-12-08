@@ -76,34 +76,42 @@ LAYERS = [
             ], breakdown=[
                 sub("Consumer chat assistants", ["ChatGPT (OpenAI)", "Claude (Anthropic)", "Gemini (Google)", "Meta AI", "Grok"]),
                 sub("Enterprise / work assistants", ["Microsoft Copilot", "Glean Assistant", "Gemini for Workspace"]),
-                sub("Search-native assistants", ["Perplexity", "You.com", "Arc Search (The Browser Company)"]),
+                sub("Search-native assistants", ["Perplexity", "You.com"]),
                 sub("Model access, bring your own UI", ["Anthropic API", "OpenAI API", "Google AI Studio"]),
             ]),
+            seg("Always-on personal agents", [
+                "ChatGPT dots (OpenAI)", "Muse (Meta)", "Gemini Tasks (Google)",
+                "Claude Duet (Anthropic)", "OpenClaw",
+            ], breakdown=[
+                sub("Hosted by labs & platforms", ["ChatGPT dots (OpenAI)", "Muse (Meta)", "Gemini Tasks (Google)", "Claude Duet (Anthropic)", "Grok Bot (SpaceX)"]),
+                sub("Open-source, self-hosted", ["OpenClaw", "Hermes Agent (Nous Research)"]),
+            ]),
             seg("Browser & computer-use agents", [
-                "Operator (OpenAI)", "Comet (Perplexity)", "Claude computer use",
+                "ChatGPT Work (OpenAI)", "Comet (Perplexity)", "Claude computer use",
                 "Browserbase / Browser-use", "Genspark",
             ], breakdown=[
-                sub("Browser-native agents", ["Operator (OpenAI)", "Comet (Perplexity)", "Gemini in Chrome (Google)"]),
-                sub("Desktop / OS computer-use", ["Claude computer use", "Adept (Amazon)"]),
-                sub("Browser automation infra for builders", ["Browserbase", "Browser Use", "Skyvern", "Multion"]),
-                sub("New agentic browsers", ["Genspark", "Dia (The Browser Company)", "Arc"]),
+                sub("Browser-native agents", ["ChatGPT Work (OpenAI)", "Comet (Perplexity)", "Gemini in Chrome (Google)"]),
+                sub("Desktop / OS computer-use", ["Claude computer use"]),
+                sub("Browser automation infra for builders", ["Browserbase", "Browser Use", "Skyvern", "Amazon Nova Act"]),
+                sub("New agentic browsers", ["Genspark", "Dia (Atlassian)", "Opera Neon"]),
             ]),
             seg("Coding agents", [
-                "Claude Code", "Cursor", "GitHub Copilot", "Devin (Cognition)",
-                "Windsurf", "Replit Agent",
+                "Claude Code", "Grok Build (formerly Cursor)", "GitHub Copilot",
+                "Devin (Cognition)", "Lovable", "Replit Agent",
             ], breakdown=[
-                sub("IDE-embedded", ["Cursor", "Windsurf", "GitHub Copilot", "Cody (Sourcegraph)"]),
-                sub("CLI / terminal agents", ["Claude Code", "OpenAI Codex CLI", "Aider", "Amazon Q Developer CLI"]),
+                sub("IDE-embedded", ["Grok Build (formerly Cursor)", "Devin Desktop (formerly Windsurf)", "GitHub Copilot"]),
+                sub("CLI / terminal agents", ["Claude Code", "OpenAI Codex CLI", "Kiro CLI (AWS)", "Amp", "Aider"]),
                 sub("Autonomous SWE agents", ["Devin (Cognition)", "Replit Agent", "Factory AI"]),
-                sub("Code review & QA agents", ["Greptile", "CodeRabbit", "Graphite Diamond"]),
+                sub("Prompt-to-app builders", ["Lovable", "Bolt", "v0 (Vercel)"]),
+                sub("Code review & QA agents", ["Greptile", "CodeRabbit", "Graphite"]),
             ]),
             seg("Customer support & sales", [
-                "Sierra", "Decagon", "Intercom Fin", "Salesforce Agentforce",
+                "Sierra", "Decagon", "Fin (Salesforce)", "Salesforce Agentforce",
                 "Clay", "11x",
             ], breakdown=[
-                sub("Support / CX agents", ["Sierra", "Decagon", "Intercom Fin", "Ada"]),
+                sub("Support / CX agents", ["Sierra", "Decagon", "Fin (Salesforce)", "Ada"]),
                 sub("Sales SDR & outbound agents", ["11x", "Artisan", "Clay"]),
-                sub("Revenue / CRM-native agents", ["Salesforce Agentforce", "HubSpot Breeze"]),
+                sub("Revenue / CRM-native agents", ["Salesforce Agentforce", "HubSpot Agent Hub"]),
                 sub("Voice agents", ["Bland AI", "Vapi", "Retell AI"]),
             ]),
             seg("Enterprise knowledge / research", [
@@ -112,13 +120,19 @@ LAYERS = [
                 sub("Enterprise search & RAG", ["Glean", "Hebbia", "You.com for Business"]),
                 sub("Research assistants", ["Elicit", "Consensus", "Perplexity Enterprise"]),
                 sub("Analyst / BI copilots", ["Rogo", "AlphaSense"]),
-                sub("Legal research", ["Harvey (legal)", "CoCounsel (Thomson Reuters)", "Robin AI"]),
+                sub("Legal research", ["Harvey (legal)", "CoCounsel (Thomson Reuters)"]),
+            ]),
+            seg("IT & security operations agents", [
+                "ServiceNow", "Aisera (Automation Anywhere)", "Torq", "7AI", "Dropzone AI",
+            ], breakdown=[
+                sub("IT service desk agents", ["ServiceNow", "Moveworks (ServiceNow)", "Aisera (Automation Anywhere)"]),
+                sub("Security operations (SOC) agents", ["Torq", "7AI", "Dropzone AI", "Prophet Security"]),
             ]),
             seg("Marketing & content agents", [
-                "Jasper", "Copy.ai", "Writer", "Surfer SEO",
+                "Jasper", "Copy.ai (Fullcast)", "Writer", "Surfer",
             ], breakdown=[
-                sub("Content generation", ["Jasper", "Copy.ai", "Writer"]),
-                sub("SEO & content ops", ["Surfer SEO", "Clearscope"]),
+                sub("Content generation", ["Jasper", "Copy.ai (Fullcast)", "Writer"]),
+                sub("SEO & content ops", ["Surfer", "Clearscope"]),
                 sub("Social & ad creative agents", ["AdCreative.ai", "Omneky"]),
             ]),
             seg("Education & tutoring agents", [
@@ -126,7 +140,7 @@ LAYERS = [
             ], breakdown=[
                 sub("Tutoring assistants", ["Khanmigo"]),
                 sub("Language learning agents", ["Speak", "Duolingo Max"]),
-                sub("Corporate learning agents", ["Sana Labs"]),
+                sub("Corporate learning agents", ["Sana (Workday)"]),
             ]),
             seg("Embodied / physical-world agents", [
                 "Figure", "Physical Intelligence", "Skild AI",
@@ -136,12 +150,12 @@ LAYERS = [
             ]),
             seg("Other verticals", [
                 "Abridge (health)", "Rogo (finance)", "EvenUp (legal)",
-                "Sierra (travel/CX)", "Cradle (hardware eng.)",
+                "Sierra (travel/CX)", "Cradle (protein engineering)",
             ], breakdown=[
                 sub("Healthcare", ["Abridge (health)", "Ambience Healthcare", "Nabla"]),
-                sub("Finance & accounting", ["Rogo (finance)", "Fintool", "Basis"]),
+                sub("Finance & accounting", ["Rogo (finance)", "Basis"]),
                 sub("Legal", ["EvenUp (legal)", "Harvey (legal)", "Eve (litigation)"]),
-                sub("Life sciences / biotech", ["Cradle (hardware eng.)", "Latch Bio"]),
+                sub("Life sciences / biotech", ["Cradle (protein engineering)", "Latch Bio"]),
                 sub("Recruiting & HR", ["Mercor", "Fetcher", "Eightfold"]),
             ]),
         ],
@@ -153,35 +167,37 @@ LAYERS = [
         [
             seg("Agent SDKs & frameworks", [
                 "Claude Agent SDK", "OpenAI Agents SDK", "LangGraph",
-                "CrewAI", "Google ADK", "AutoGen / AG2", "Pydantic AI",
+                "CrewAI", "Google ADK", "Microsoft Agent Framework", "Pydantic AI",
             ], breakdown=[
                 sub("First-party lab SDKs", ["Claude Agent SDK", "OpenAI Agents SDK", "Google ADK"]),
-                sub("Open-source multi-agent frameworks", ["LangGraph", "CrewAI", "AutoGen / AG2", "Microsoft Semantic Kernel"]),
+                sub("Open-source multi-agent frameworks", ["LangGraph", "CrewAI", "Microsoft Agent Framework", "AG2"]),
                 sub("Typed / validation-first", ["Pydantic AI", "Instructor"]),
                 sub("Retrieval-origin frameworks", ["LlamaIndex Workflows", "Haystack (deepset)"]),
             ]),
             seg("No/low-code agent builders", [
-                "Dust", "Lindy", "Relevance AI", "n8n", "Zapier Agents",
+                "Dust", "Lindy", "Relevance AI", "n8n", "AI by Zapier",
                 "Vellum",
             ], breakdown=[
                 sub("General agent builders", ["Dust", "Lindy", "Relevance AI"]),
-                sub("Workflow automation with agent steps", ["n8n", "Zapier Agents", "Make"]),
+                sub("Workflow automation with agent steps", ["n8n", "AI by Zapier", "Make"]),
                 sub("Enterprise low-code", ["Microsoft Copilot Studio", "Vellum"]),
             ]),
             seg("Multi-agent & enterprise runtime", [
-                "AWS Bedrock AgentCore", "Azure AI Foundry Agent Service",
-                "Vertex AI Agent Builder", "UiPath Agentic Automation",
+                "AWS Bedrock AgentCore", "Microsoft Foundry Agent Service",
+                "Gemini Enterprise Agent Platform", "Claude Managed Agents",
+                "OpenAI Frontier", "UiPath Agentic Automation",
             ], breakdown=[
-                sub("Hyperscaler agent runtimes", ["AWS Bedrock AgentCore", "Azure AI Foundry Agent Service", "Vertex AI Agent Builder"]),
+                sub("Hyperscaler agent runtimes", ["AWS Bedrock AgentCore", "Microsoft Foundry Agent Service", "Gemini Enterprise Agent Platform"]),
+                sub("Lab-run agent platforms", ["Claude Managed Agents", "OpenAI Frontier"]),
                 sub("Enterprise automation platforms", ["UiPath Agentic Automation", "Automation Anywhere", "Workday Illuminate"]),
                 sub("Agent orchestration infra", ["Temporal", "Restate"]),
             ]),
             seg("Evaluation & observability", [
-                "LangSmith", "Braintrust", "Arize", "Weights & Biases Weave",
-                "Langfuse", "Humanloop",
+                "LangSmith", "Braintrust", "Arize (Dynatrace)", "Weights & Biases Weave",
+                "Langfuse (ClickHouse)",
             ], breakdown=[
-                sub("Agent / LLM observability", ["LangSmith", "Langfuse", "Arize", "Helicone"]),
-                sub("Eval platforms", ["Braintrust", "Humanloop", "Weights & Biases Weave"]),
+                sub("Agent / LLM observability", ["LangSmith", "Langfuse (ClickHouse)", "Arize (Dynatrace)"]),
+                sub("Eval platforms", ["Braintrust", "Weights & Biases Weave"]),
             ]),
             seg("Memory, retrieval & data", [
                 "Pinecone", "Weaviate", "LlamaIndex", "Mem0", "Letta",
@@ -191,9 +207,9 @@ LAYERS = [
                 sub("Retrieval frameworks", ["LlamaIndex", "LangChain retrieval"]),
             ]),
             seg("Model gateways & routers", [
-                "OpenRouter", "Portkey", "LiteLLM", "Martian",
+                "OpenRouter", "Portkey (Palo Alto Networks)", "LiteLLM", "Martian",
             ], breakdown=[
-                sub("Unified API gateways", ["OpenRouter", "Portkey"]),
+                sub("Unified API gateways", ["OpenRouter", "Portkey (Palo Alto Networks)"]),
                 sub("Open-source routing libraries", ["LiteLLM"]),
                 sub("Cost / performance routers", ["Martian", "Not Diamond"]),
             ]),
@@ -201,12 +217,12 @@ LAYERS = [
                 "E2B", "Modal", "Daytona",
             ], breakdown=[
                 sub("Code execution sandboxes", ["E2B", "Modal"]),
-                sub("Cloud dev environments for agents", ["Daytona", "CodeSandbox"]),
+                sub("Cloud dev environments for agents", ["Daytona", "CodeSandbox (Together AI)"]),
             ]),
             seg("Usage metering & billing for agents", [
-                "Orb", "Metronome",
+                "Orb (Adyen)", "Metronome (Stripe)",
             ], breakdown=[
-                sub("Usage-based billing infra", ["Orb", "Metronome"]),
+                sub("Usage-based billing infra", ["Orb (Adyen)", "Metronome (Stripe)"]),
             ]),
         ],
     ),
@@ -216,25 +232,25 @@ LAYERS = [
         "How agents talk to tools, each other and businesses — see cheqd/agent-toolkit's capability map for the detailed breakdown",
         [
             seg("Tool & data access", [
-                "MCP (Anthropic)", "OpenAPI tool calling",
+                "MCP (Agentic AI Foundation)", "OpenAPI tool calling",
             ], breakdown=[
-                sub("MCP ecosystem", ["MCP (Anthropic)", "Smithery (MCP registry)", "Glama (MCP registry)"]),
+                sub("MCP ecosystem", ["MCP (Agentic AI Foundation)", "Smithery (Arcade)", "Glama (MCP registry)"]),
                 sub("Tool-calling infra for builders", ["OpenAPI tool calling", "Composio", "Arcade AI"]),
             ]),
             seg("Agent-to-agent & discovery", [
-                "A2A (Linux Foundation)", "AGNTCY (Cisco)", "ANS",
+                "A2A (Agentic AI Foundation)", "AGNTCY (Linux Foundation)", "ANS",
             ], breakdown=[
-                sub("Agent-to-agent messaging", ["A2A (Linux Foundation)", "AGNTCY (Cisco)"]),
+                sub("Agent-to-agent messaging", ["A2A (Agentic AI Foundation)", "AGNTCY (Linux Foundation)"]),
                 sub("Naming & discovery", ["ANS", "ERC-8004"]),
-                sub("Agent registries & marketplaces", ["Agent.ai"]),
             ]),
             seg("Commerce & payments", [
-                "AP2 (Google)", "ACP (OpenAI)", "UCP (Google)", "x402",
+                "AP2 (Google / FIDO)", "ACP (OpenAI / Stripe)", "UCP (Google)", "x402 (Linux Foundation)",
                 "TAP (Visa)", "MPP (Stripe/Tempo)",
             ], breakdown=[
-                sub("Mandate & intent protocols", ["AP2 (Google)", "Verifiable Intent (Mastercard)"]),
-                sub("Checkout protocols", ["ACP (OpenAI)", "UCP (Google)", "TAP (Visa)"]),
-                sub("HTTP-native & stablecoin payments", ["x402", "MPP (Stripe/Tempo)", "L402"]),
+                sub("Mandate & intent protocols", ["AP2 (Google / FIDO)", "Verifiable Intent (Mastercard / FIDO)"]),
+                sub("Checkout protocols", ["ACP (OpenAI / Stripe)", "UCP (Google)", "TAP (Visa)"]),
+                sub("HTTP-native & stablecoin payments", ["x402 (Linux Foundation)", "MPP (Stripe/Tempo)", "L402"]),
+                sub("Card-scheme agent programmes", ["Mastercard Agent Pay", "American Express ACE"]),
                 sub("Payment credential infra", ["Stripe Shared Payment Tokens", "Skyfire"]),
             ]),
         ],
@@ -251,13 +267,21 @@ LAYERS = [
                 sub("Personal-agent-to-business protocols", ["PAP / Poppy (Sierra)"]),
                 sub("On-chain agent identity", ["ERC-8004"]),
             ]),
-            seg("Guardrails & red-teaming", [
-                "Lakera", "CalypsoAI", "HiddenLayer", "Robust Intelligence (Cisco)",
-                "Prompt Security",
+            seg("Third-party agent verification", [
+                "Web Bot Auth (IETF)", "Cloudflare", "Akamai", "DataDome",
+                "HUMAN AgenticTrust",
             ], breakdown=[
-                sub("Runtime guardrails", ["Lakera", "CalypsoAI", "Prompt Security"]),
+                sub("Signed-agent standards", ["Web Bot Auth (IETF)", "TAP (Visa)"]),
+                sub("Verification at the edge / CDN", ["Cloudflare", "Akamai"]),
+                sub("Agent trust & bot management", ["DataDome", "HUMAN AgenticTrust"]),
+            ]),
+            seg("Guardrails & red-teaming", [
+                "Lakera (Check Point)", "F5 AI Guardrails (CalypsoAI)", "HiddenLayer",
+                "Robust Intelligence (Cisco)", "Prompt Security (SentinelOne)",
+            ], breakdown=[
+                sub("Runtime guardrails", ["Lakera (Check Point)", "F5 AI Guardrails (CalypsoAI)", "Prompt Security (SentinelOne)", "Zenity"]),
                 sub("Model & red-team testing", ["HiddenLayer", "Robust Intelligence (Cisco)", "Mindgard"]),
-                sub("Open-source guardrail frameworks", ["NeMo Guardrails (Nvidia)", "Guardrails AI", "LLM Guard"]),
+                sub("Open-source guardrail frameworks", ["NeMo Guardrails (Nvidia)", "Guardrails AI"]),
             ]),
             seg("AI governance & risk", [
                 "Credo AI", "Holistic AI", "OneTrust AI Governance",
@@ -271,10 +295,12 @@ LAYERS = [
             ], breakdown=[
                 sub("Enterprise IAM extending to agents", ["Okta (Cross App Access)", "Auth0", "Microsoft Entra Agent ID"]),
                 sub("Developer-first auth", ["WorkOS", "Clerk", "Ory"]),
+                sub("Non-human & workload identity", ["Astrix (Cisco)", "Aembit", "Keycard"]),
             ]),
             seg("Liability & insurance", [
-                "Armilla AI", "Munich Re (aiSure)", "Chubb",
+                "AIUC", "Armilla AI", "Munich Re (aiSure)", "Chubb",
             ], breakdown=[
+                sub("Agent certification & insurance", ["AIUC"]),
                 sub("AI performance warranty & cover", ["Armilla AI", "Munich Re (aiSure)"]),
                 sub("Insurers underwriting AI risk", ["Chubb"]),
             ]),
@@ -286,25 +312,26 @@ LAYERS = [
         "What everything above is built on",
         [
             seg("Frontier labs", [
-                "Anthropic", "OpenAI", "Google DeepMind", "Meta", "xAI", "Mistral",
+                "Anthropic", "OpenAI", "Google DeepMind", "Meta", "SpaceX (formerly xAI)", "Mistral",
             ], breakdown=[
-                sub("US labs", ["Anthropic", "OpenAI", "xAI"]),
+                sub("US labs", ["Anthropic", "OpenAI", "SpaceX (formerly xAI)"]),
                 sub("Big tech labs", ["Google DeepMind", "Meta"]),
                 sub("European labs", ["Mistral"]),
             ]),
             seg("Open-weight models", [
-                "Llama (Meta)", "Qwen (Alibaba)", "DeepSeek", "Mistral",
+                "Llama (Meta)", "Nemotron (Nvidia)", "Qwen (Alibaba)", "DeepSeek", "Mistral",
             ], breakdown=[
-                sub("US open-weight", ["Llama (Meta)", "OLMo (AI2)"]),
-                sub("Chinese open-weight", ["Qwen (Alibaba)", "DeepSeek", "Kimi (Moonshot)"]),
+                sub("US open-weight", ["Llama (Meta)", "Nemotron (Nvidia)", "Gemma (Google)", "OLMo (AI2)"]),
+                sub("Chinese open-weight", ["Qwen (Alibaba)", "DeepSeek", "Kimi (Moonshot)", "GLM (Z.ai)", "MiniMax"]),
                 sub("European open-weight", ["Mistral"]),
             ]),
             seg("Model hosting & inference", [
                 "Together AI", "Fireworks AI", "Groq", "Amazon Bedrock",
-                "Azure AI Foundry", "Vertex AI",
+                "Microsoft Foundry", "Gemini Enterprise Agent Platform",
             ], breakdown=[
-                sub("Hyperscaler-native", ["Amazon Bedrock", "Azure AI Foundry", "Vertex AI"]),
+                sub("Hyperscaler-native", ["Amazon Bedrock", "Microsoft Foundry", "Gemini Enterprise Agent Platform"]),
                 sub("Inference specialists", ["Together AI", "Fireworks AI", "Groq", "Cerebras"]),
+                sub("Model hubs", ["Hugging Face"]),
             ]),
             seg("Compute & training infra", [
                 "Nvidia", "AWS", "Microsoft Azure", "Google Cloud", "CoreWeave",
@@ -448,7 +475,7 @@ def render_index():
     out.append(
         "<footer>Sketch, not exhaustive. Protocol detail (A2A, AP2, MCP and the rest) is tracked at "
         "cheqd/agent-toolkit's capability map; this map's protocols row is a summary pointer to it, not a "
-        "replacement. Last assembled 2026-11-20. Built by "
+        "replacement. Last assembled 2026-12-08. Built by "
         "<a href='https://authrty.ai' target='_blank' rel='noopener'>Authrty</a>.</footer>"
     )
     out.append("</body></html>")

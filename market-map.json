@@ -87,10 +87,6 @@
                 {
                   "name": "You.com",
                   "logo": "assets/logos/you-com.png"
-                },
-                {
-                  "name": "Arc Search (The Browser Company)",
-                  "logo": "assets/logos/arc-search-the-browser-company.png"
                 }
               ]
             },
@@ -114,12 +110,78 @@
           ]
         },
         {
+          "name": "Always-on personal agents",
+          "page": "pages/always-on-personal-agents.html",
+          "items": [
+            {
+              "name": "ChatGPT dots (OpenAI)",
+              "logo": "assets/logos/chatgpt-dots-openai.png"
+            },
+            {
+              "name": "Muse (Meta)",
+              "logo": "assets/logos/muse-meta.png"
+            },
+            {
+              "name": "Gemini Tasks (Google)",
+              "logo": "assets/logos/gemini-tasks-google.png"
+            },
+            {
+              "name": "Claude Duet (Anthropic)",
+              "logo": "assets/logos/claude-duet-anthropic.png"
+            },
+            {
+              "name": "OpenClaw",
+              "logo": "assets/logos/openclaw.png"
+            }
+          ],
+          "breakdown": [
+            {
+              "name": "Hosted by labs & platforms",
+              "items": [
+                {
+                  "name": "ChatGPT dots (OpenAI)",
+                  "logo": "assets/logos/chatgpt-dots-openai.png"
+                },
+                {
+                  "name": "Muse (Meta)",
+                  "logo": "assets/logos/muse-meta.png"
+                },
+                {
+                  "name": "Gemini Tasks (Google)",
+                  "logo": "assets/logos/gemini-tasks-google.png"
+                },
+                {
+                  "name": "Claude Duet (Anthropic)",
+                  "logo": "assets/logos/claude-duet-anthropic.png"
+                },
+                {
+                  "name": "Grok Bot (SpaceX)",
+                  "logo": "assets/logos/grok-bot-spacex.png"
+                }
+              ]
+            },
+            {
+              "name": "Open-source, self-hosted",
+              "items": [
+                {
+                  "name": "OpenClaw",
+                  "logo": "assets/logos/openclaw.png"
+                },
+                {
+                  "name": "Hermes Agent (Nous Research)",
+                  "logo": "assets/logos/hermes-agent-nous-research.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "Browser & computer-use agents",
           "page": "pages/browser-computer-use-agents.html",
           "items": [
             {
-              "name": "Operator (OpenAI)",
-              "logo": "assets/logos/operator-openai.png"
+              "name": "ChatGPT Work (OpenAI)",
+              "logo": "assets/logos/chatgpt-work-openai.png"
             },
             {
               "name": "Comet (Perplexity)",
@@ -143,8 +205,8 @@
               "name": "Browser-native agents",
               "items": [
                 {
-                  "name": "Operator (OpenAI)",
-                  "logo": "assets/logos/operator-openai.png"
+                  "name": "ChatGPT Work (OpenAI)",
+                  "logo": "assets/logos/chatgpt-work-openai.png"
                 },
                 {
                   "name": "Comet (Perplexity)",
@@ -162,10 +224,6 @@
                 {
                   "name": "Claude computer use",
                   "logo": "assets/logos/claude-computer-use.png"
-                },
-                {
-                  "name": "Adept (Amazon)",
-                  "logo": "assets/logos/adept-amazon.png"
                 }
               ]
             },
@@ -185,8 +243,8 @@
                   "logo": "assets/logos/skyvern.png"
                 },
                 {
-                  "name": "Multion",
-                  "logo": "assets/logos/multion.png"
+                  "name": "Amazon Nova Act",
+                  "logo": "assets/logos/amazon-nova-act.png"
                 }
               ]
             },
@@ -198,12 +256,12 @@
                   "logo": "assets/logos/genspark.png"
                 },
                 {
-                  "name": "Dia (The Browser Company)",
-                  "logo": "assets/logos/dia-the-browser-company.png"
+                  "name": "Dia (Atlassian)",
+                  "logo": "assets/logos/dia-atlassian.png"
                 },
                 {
-                  "name": "Arc",
-                  "logo": "assets/logos/arc.png"
+                  "name": "Opera Neon",
+                  "logo": "assets/logos/opera-neon.png"
                 }
               ]
             }
@@ -218,8 +276,8 @@
               "logo": "assets/logos/claude-code.png"
             },
             {
-              "name": "Cursor",
-              "logo": "assets/logos/cursor.png"
+              "name": "Grok Build (formerly Cursor)",
+              "logo": "assets/logos/grok-build-formerly-cursor.png"
             },
             {
               "name": "GitHub Copilot",
@@ -230,8 +288,8 @@
               "logo": "assets/logos/devin-cognition.png"
             },
             {
-              "name": "Windsurf",
-              "logo": "assets/logos/windsurf.png"
+              "name": "Lovable",
+              "logo": "assets/logos/lovable.png"
             },
             {
               "name": "Replit Agent",
@@ -243,20 +301,16 @@
               "name": "IDE-embedded",
               "items": [
                 {
-                  "name": "Cursor",
-                  "logo": "assets/logos/cursor.png"
+                  "name": "Grok Build (formerly Cursor)",
+                  "logo": "assets/logos/grok-build-formerly-cursor.png"
                 },
                 {
-                  "name": "Windsurf",
-                  "logo": "assets/logos/windsurf.png"
+                  "name": "Devin Desktop (formerly Windsurf)",
+                  "logo": "assets/logos/devin-desktop-formerly-windsurf.png"
                 },
                 {
                   "name": "GitHub Copilot",
                   "logo": "assets/logos/github-copilot.png"
-                },
-                {
-                  "name": "Cody (Sourcegraph)",
-                  "logo": "assets/logos/cody-sourcegraph.png"
                 }
               ]
             },
@@ -272,12 +326,16 @@
                   "logo": "assets/logos/openai-codex-cli.png"
                 },
                 {
-                  "name": "Aider",
-                  "logo": null
+                  "name": "Kiro CLI (AWS)",
+                  "logo": "assets/logos/kiro-cli-aws.png"
                 },
                 {
-                  "name": "Amazon Q Developer CLI",
-                  "logo": "assets/logos/amazon-q-developer-cli.png"
+                  "name": "Amp",
+                  "logo": "assets/logos/amp.png"
+                },
+                {
+                  "name": "Aider",
+                  "logo": null
                 }
               ]
             },
@@ -299,6 +357,23 @@
               ]
             },
             {
+              "name": "Prompt-to-app builders",
+              "items": [
+                {
+                  "name": "Lovable",
+                  "logo": "assets/logos/lovable.png"
+                },
+                {
+                  "name": "Bolt",
+                  "logo": "assets/logos/bolt.png"
+                },
+                {
+                  "name": "v0 (Vercel)",
+                  "logo": "assets/logos/v0-vercel.png"
+                }
+              ]
+            },
+            {
               "name": "Code review & QA agents",
               "items": [
                 {
@@ -310,8 +385,8 @@
                   "logo": "assets/logos/coderabbit.png"
                 },
                 {
-                  "name": "Graphite Diamond",
-                  "logo": "assets/logos/graphite-diamond.png"
+                  "name": "Graphite",
+                  "logo": "assets/logos/graphite.png"
                 }
               ]
             }
@@ -330,8 +405,8 @@
               "logo": "assets/logos/decagon.png"
             },
             {
-              "name": "Intercom Fin",
-              "logo": "assets/logos/intercom-fin.png"
+              "name": "Fin (Salesforce)",
+              "logo": "assets/logos/fin-salesforce.png"
             },
             {
               "name": "Salesforce Agentforce",
@@ -359,8 +434,8 @@
                   "logo": "assets/logos/decagon.png"
                 },
                 {
-                  "name": "Intercom Fin",
-                  "logo": "assets/logos/intercom-fin.png"
+                  "name": "Fin (Salesforce)",
+                  "logo": "assets/logos/fin-salesforce.png"
                 },
                 {
                   "name": "Ada",
@@ -393,8 +468,8 @@
                   "logo": "assets/logos/salesforce-agentforce.png"
                 },
                 {
-                  "name": "HubSpot Breeze",
-                  "logo": "assets/logos/hubspot-breeze.png"
+                  "name": "HubSpot Agent Hub",
+                  "logo": "assets/logos/hubspot-agent-hub.png"
                 }
               ]
             },
@@ -500,10 +575,72 @@
                 {
                   "name": "CoCounsel (Thomson Reuters)",
                   "logo": "assets/logos/cocounsel-thomson-reuters.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "IT & security operations agents",
+          "page": "pages/it-security-operations-agents.html",
+          "items": [
+            {
+              "name": "ServiceNow",
+              "logo": "assets/logos/servicenow.png"
+            },
+            {
+              "name": "Aisera (Automation Anywhere)",
+              "logo": "assets/logos/aisera-automation-anywhere.png"
+            },
+            {
+              "name": "Torq",
+              "logo": "assets/logos/torq.png"
+            },
+            {
+              "name": "7AI",
+              "logo": "assets/logos/7ai.png"
+            },
+            {
+              "name": "Dropzone AI",
+              "logo": "assets/logos/dropzone-ai.png"
+            }
+          ],
+          "breakdown": [
+            {
+              "name": "IT service desk agents",
+              "items": [
+                {
+                  "name": "ServiceNow",
+                  "logo": "assets/logos/servicenow.png"
                 },
                 {
-                  "name": "Robin AI",
-                  "logo": "assets/logos/robin-ai.png"
+                  "name": "Moveworks (ServiceNow)",
+                  "logo": "assets/logos/moveworks-servicenow.png"
+                },
+                {
+                  "name": "Aisera (Automation Anywhere)",
+                  "logo": "assets/logos/aisera-automation-anywhere.png"
+                }
+              ]
+            },
+            {
+              "name": "Security operations (SOC) agents",
+              "items": [
+                {
+                  "name": "Torq",
+                  "logo": "assets/logos/torq.png"
+                },
+                {
+                  "name": "7AI",
+                  "logo": "assets/logos/7ai.png"
+                },
+                {
+                  "name": "Dropzone AI",
+                  "logo": "assets/logos/dropzone-ai.png"
+                },
+                {
+                  "name": "Prophet Security",
+                  "logo": "assets/logos/prophet-security.png"
                 }
               ]
             }
@@ -518,16 +655,16 @@
               "logo": "assets/logos/jasper.png"
             },
             {
-              "name": "Copy.ai",
-              "logo": "assets/logos/copy-ai.png"
+              "name": "Copy.ai (Fullcast)",
+              "logo": "assets/logos/copy-ai-fullcast.png"
             },
             {
               "name": "Writer",
               "logo": "assets/logos/writer.png"
             },
             {
-              "name": "Surfer SEO",
-              "logo": "assets/logos/surfer-seo.png"
+              "name": "Surfer",
+              "logo": "assets/logos/surfer.png"
             }
           ],
           "breakdown": [
@@ -539,8 +676,8 @@
                   "logo": "assets/logos/jasper.png"
                 },
                 {
-                  "name": "Copy.ai",
-                  "logo": "assets/logos/copy-ai.png"
+                  "name": "Copy.ai (Fullcast)",
+                  "logo": "assets/logos/copy-ai-fullcast.png"
                 },
                 {
                   "name": "Writer",
@@ -552,8 +689,8 @@
               "name": "SEO & content ops",
               "items": [
                 {
-                  "name": "Surfer SEO",
-                  "logo": "assets/logos/surfer-seo.png"
+                  "name": "Surfer",
+                  "logo": "assets/logos/surfer.png"
                 },
                 {
                   "name": "Clearscope",
@@ -620,8 +757,8 @@
               "name": "Corporate learning agents",
               "items": [
                 {
-                  "name": "Sana Labs",
-                  "logo": "assets/logos/sana-labs.png"
+                  "name": "Sana (Workday)",
+                  "logo": "assets/logos/sana-workday.png"
                 }
               ]
             }
@@ -698,8 +835,8 @@
               "logo": "assets/logos/sierra-travel-cx.png"
             },
             {
-              "name": "Cradle (hardware eng.)",
-              "logo": "assets/logos/cradle-hardware-eng.png"
+              "name": "Cradle (protein engineering)",
+              "logo": "assets/logos/cradle-protein-engineering.png"
             }
           ],
           "breakdown": [
@@ -728,10 +865,6 @@
                   "logo": "assets/logos/rogo-finance.png"
                 },
                 {
-                  "name": "Fintool",
-                  "logo": "assets/logos/fintool.png"
-                },
-                {
                   "name": "Basis",
                   "logo": "assets/logos/basis.png"
                 }
@@ -758,8 +891,8 @@
               "name": "Life sciences / biotech",
               "items": [
                 {
-                  "name": "Cradle (hardware eng.)",
-                  "logo": "assets/logos/cradle-hardware-eng.png"
+                  "name": "Cradle (protein engineering)",
+                  "logo": "assets/logos/cradle-protein-engineering.png"
                 },
                 {
                   "name": "Latch Bio",
@@ -818,8 +951,8 @@
               "logo": "assets/logos/google-adk.png"
             },
             {
-              "name": "AutoGen / AG2",
-              "logo": "assets/logos/autogen-ag2.png"
+              "name": "Microsoft Agent Framework",
+              "logo": "assets/logos/microsoft-agent-framework.png"
             },
             {
               "name": "Pydantic AI",
@@ -856,12 +989,12 @@
                   "logo": "assets/logos/crewai.png"
                 },
                 {
-                  "name": "AutoGen / AG2",
-                  "logo": "assets/logos/autogen-ag2.png"
+                  "name": "Microsoft Agent Framework",
+                  "logo": "assets/logos/microsoft-agent-framework.png"
                 },
                 {
-                  "name": "Microsoft Semantic Kernel",
-                  "logo": "assets/logos/microsoft-semantic-kernel.png"
+                  "name": "AG2",
+                  "logo": "assets/logos/ag2.png"
                 }
               ]
             },
@@ -914,8 +1047,8 @@
               "logo": "assets/logos/n8n.png"
             },
             {
-              "name": "Zapier Agents",
-              "logo": "assets/logos/zapier-agents.png"
+              "name": "AI by Zapier",
+              "logo": "assets/logos/ai-by-zapier.png"
             },
             {
               "name": "Vellum",
@@ -948,8 +1081,8 @@
                   "logo": "assets/logos/n8n.png"
                 },
                 {
-                  "name": "Zapier Agents",
-                  "logo": "assets/logos/zapier-agents.png"
+                  "name": "AI by Zapier",
+                  "logo": "assets/logos/ai-by-zapier.png"
                 },
                 {
                   "name": "Make",
@@ -981,12 +1114,20 @@
               "logo": "assets/logos/aws-bedrock-agentcore.png"
             },
             {
-              "name": "Azure AI Foundry Agent Service",
-              "logo": "assets/logos/azure-ai-foundry-agent-service.png"
+              "name": "Microsoft Foundry Agent Service",
+              "logo": "assets/logos/microsoft-foundry-agent-service.png"
             },
             {
-              "name": "Vertex AI Agent Builder",
-              "logo": "assets/logos/vertex-ai-agent-builder.png"
+              "name": "Gemini Enterprise Agent Platform",
+              "logo": "assets/logos/gemini-enterprise-agent-platform.png"
+            },
+            {
+              "name": "Claude Managed Agents",
+              "logo": "assets/logos/claude-managed-agents.png"
+            },
+            {
+              "name": "OpenAI Frontier",
+              "logo": "assets/logos/openai-frontier.png"
             },
             {
               "name": "UiPath Agentic Automation",
@@ -1002,12 +1143,25 @@
                   "logo": "assets/logos/aws-bedrock-agentcore.png"
                 },
                 {
-                  "name": "Azure AI Foundry Agent Service",
-                  "logo": "assets/logos/azure-ai-foundry-agent-service.png"
+                  "name": "Microsoft Foundry Agent Service",
+                  "logo": "assets/logos/microsoft-foundry-agent-service.png"
                 },
                 {
-                  "name": "Vertex AI Agent Builder",
-                  "logo": "assets/logos/vertex-ai-agent-builder.png"
+                  "name": "Gemini Enterprise Agent Platform",
+                  "logo": "assets/logos/gemini-enterprise-agent-platform.png"
+                }
+              ]
+            },
+            {
+              "name": "Lab-run agent platforms",
+              "items": [
+                {
+                  "name": "Claude Managed Agents",
+                  "logo": "assets/logos/claude-managed-agents.png"
+                },
+                {
+                  "name": "OpenAI Frontier",
+                  "logo": "assets/logos/openai-frontier.png"
                 }
               ]
             },
@@ -1056,20 +1210,16 @@
               "logo": "assets/logos/braintrust.png"
             },
             {
-              "name": "Arize",
-              "logo": "assets/logos/arize.png"
+              "name": "Arize (Dynatrace)",
+              "logo": "assets/logos/arize-dynatrace.png"
             },
             {
               "name": "Weights & Biases Weave",
               "logo": "assets/logos/weights-biases-weave.png"
             },
             {
-              "name": "Langfuse",
-              "logo": "assets/logos/langfuse.png"
-            },
-            {
-              "name": "Humanloop",
-              "logo": "assets/logos/humanloop.png"
+              "name": "Langfuse (ClickHouse)",
+              "logo": "assets/logos/langfuse-clickhouse.png"
             }
           ],
           "breakdown": [
@@ -1081,16 +1231,12 @@
                   "logo": "assets/logos/langsmith.png"
                 },
                 {
-                  "name": "Langfuse",
-                  "logo": "assets/logos/langfuse.png"
+                  "name": "Langfuse (ClickHouse)",
+                  "logo": "assets/logos/langfuse-clickhouse.png"
                 },
                 {
-                  "name": "Arize",
-                  "logo": "assets/logos/arize.png"
-                },
-                {
-                  "name": "Helicone",
-                  "logo": "assets/logos/helicone.png"
+                  "name": "Arize (Dynatrace)",
+                  "logo": "assets/logos/arize-dynatrace.png"
                 }
               ]
             },
@@ -1100,10 +1246,6 @@
                 {
                   "name": "Braintrust",
                   "logo": "assets/logos/braintrust.png"
-                },
-                {
-                  "name": "Humanloop",
-                  "logo": "assets/logos/humanloop.png"
                 },
                 {
                   "name": "Weights & Biases Weave",
@@ -1201,8 +1343,8 @@
               "logo": "assets/logos/openrouter.png"
             },
             {
-              "name": "Portkey",
-              "logo": "assets/logos/portkey.png"
+              "name": "Portkey (Palo Alto Networks)",
+              "logo": "assets/logos/portkey-palo-alto-networks.png"
             },
             {
               "name": "LiteLLM",
@@ -1222,8 +1364,8 @@
                   "logo": "assets/logos/openrouter.png"
                 },
                 {
-                  "name": "Portkey",
-                  "logo": "assets/logos/portkey.png"
+                  "name": "Portkey (Palo Alto Networks)",
+                  "logo": "assets/logos/portkey-palo-alto-networks.png"
                 }
               ]
             },
@@ -1290,7 +1432,7 @@
                   "logo": "assets/logos/daytona.png"
                 },
                 {
-                  "name": "CodeSandbox",
+                  "name": "CodeSandbox (Together AI)",
                   "logo": null
                 }
               ]
@@ -1302,12 +1444,12 @@
           "page": "pages/usage-metering-billing-for-agents.html",
           "items": [
             {
-              "name": "Orb",
-              "logo": "assets/logos/orb.png"
+              "name": "Orb (Adyen)",
+              "logo": "assets/logos/orb-adyen.png"
             },
             {
-              "name": "Metronome",
-              "logo": "assets/logos/metronome.png"
+              "name": "Metronome (Stripe)",
+              "logo": "assets/logos/metronome-stripe.png"
             }
           ],
           "breakdown": [
@@ -1315,12 +1457,12 @@
               "name": "Usage-based billing infra",
               "items": [
                 {
-                  "name": "Orb",
-                  "logo": "assets/logos/orb.png"
+                  "name": "Orb (Adyen)",
+                  "logo": "assets/logos/orb-adyen.png"
                 },
                 {
-                  "name": "Metronome",
-                  "logo": "assets/logos/metronome.png"
+                  "name": "Metronome (Stripe)",
+                  "logo": "assets/logos/metronome-stripe.png"
                 }
               ]
             }
@@ -1338,8 +1480,8 @@
           "page": "pages/tool-data-access.html",
           "items": [
             {
-              "name": "MCP (Anthropic)",
-              "logo": "assets/logos/mcp-anthropic.png"
+              "name": "MCP (Agentic AI Foundation)",
+              "logo": "assets/logos/mcp-agentic-ai-foundation.png"
             },
             {
               "name": "OpenAPI tool calling",
@@ -1351,12 +1493,12 @@
               "name": "MCP ecosystem",
               "items": [
                 {
-                  "name": "MCP (Anthropic)",
-                  "logo": "assets/logos/mcp-anthropic.png"
+                  "name": "MCP (Agentic AI Foundation)",
+                  "logo": "assets/logos/mcp-agentic-ai-foundation.png"
                 },
                 {
-                  "name": "Smithery (MCP registry)",
-                  "logo": "assets/logos/smithery-mcp-registry.png"
+                  "name": "Smithery (Arcade)",
+                  "logo": "assets/logos/smithery-arcade.png"
                 },
                 {
                   "name": "Glama (MCP registry)",
@@ -1388,12 +1530,12 @@
           "page": "pages/agent-to-agent-discovery.html",
           "items": [
             {
-              "name": "A2A (Linux Foundation)",
-              "logo": "assets/logos/a2a-linux-foundation.png"
+              "name": "A2A (Agentic AI Foundation)",
+              "logo": "assets/logos/a2a-agentic-ai-foundation.png"
             },
             {
-              "name": "AGNTCY (Cisco)",
-              "logo": "assets/logos/agntcy-cisco.png"
+              "name": "AGNTCY (Linux Foundation)",
+              "logo": "assets/logos/agntcy-linux-foundation.png"
             },
             {
               "name": "ANS",
@@ -1405,12 +1547,12 @@
               "name": "Agent-to-agent messaging",
               "items": [
                 {
-                  "name": "A2A (Linux Foundation)",
-                  "logo": "assets/logos/a2a-linux-foundation.png"
+                  "name": "A2A (Agentic AI Foundation)",
+                  "logo": "assets/logos/a2a-agentic-ai-foundation.png"
                 },
                 {
-                  "name": "AGNTCY (Cisco)",
-                  "logo": "assets/logos/agntcy-cisco.png"
+                  "name": "AGNTCY (Linux Foundation)",
+                  "logo": "assets/logos/agntcy-linux-foundation.png"
                 }
               ]
             },
@@ -1426,15 +1568,6 @@
                   "logo": "assets/logos/erc-8004.png"
                 }
               ]
-            },
-            {
-              "name": "Agent registries & marketplaces",
-              "items": [
-                {
-                  "name": "Agent.ai",
-                  "logo": null
-                }
-              ]
             }
           ]
         },
@@ -1443,20 +1576,20 @@
           "page": "pages/commerce-payments.html",
           "items": [
             {
-              "name": "AP2 (Google)",
-              "logo": "assets/logos/ap2-google.png"
+              "name": "AP2 (Google / FIDO)",
+              "logo": "assets/logos/ap2-google-fido.png"
             },
             {
-              "name": "ACP (OpenAI)",
-              "logo": "assets/logos/acp-openai.png"
+              "name": "ACP (OpenAI / Stripe)",
+              "logo": "assets/logos/acp-openai-stripe.png"
             },
             {
               "name": "UCP (Google)",
               "logo": "assets/logos/ucp-google.png"
             },
             {
-              "name": "x402",
-              "logo": "assets/logos/x402.png"
+              "name": "x402 (Linux Foundation)",
+              "logo": "assets/logos/x402-linux-foundation.png"
             },
             {
               "name": "TAP (Visa)",
@@ -1472,12 +1605,12 @@
               "name": "Mandate & intent protocols",
               "items": [
                 {
-                  "name": "AP2 (Google)",
-                  "logo": "assets/logos/ap2-google.png"
+                  "name": "AP2 (Google / FIDO)",
+                  "logo": "assets/logos/ap2-google-fido.png"
                 },
                 {
-                  "name": "Verifiable Intent (Mastercard)",
-                  "logo": "assets/logos/verifiable-intent-mastercard.png"
+                  "name": "Verifiable Intent (Mastercard / FIDO)",
+                  "logo": "assets/logos/verifiable-intent-mastercard-fido.png"
                 }
               ]
             },
@@ -1485,8 +1618,8 @@
               "name": "Checkout protocols",
               "items": [
                 {
-                  "name": "ACP (OpenAI)",
-                  "logo": "assets/logos/acp-openai.png"
+                  "name": "ACP (OpenAI / Stripe)",
+                  "logo": "assets/logos/acp-openai-stripe.png"
                 },
                 {
                   "name": "UCP (Google)",
@@ -1502,8 +1635,8 @@
               "name": "HTTP-native & stablecoin payments",
               "items": [
                 {
-                  "name": "x402",
-                  "logo": "assets/logos/x402.png"
+                  "name": "x402 (Linux Foundation)",
+                  "logo": "assets/logos/x402-linux-foundation.png"
                 },
                 {
                   "name": "MPP (Stripe/Tempo)",
@@ -1512,6 +1645,19 @@
                 {
                   "name": "L402",
                   "logo": null
+                }
+              ]
+            },
+            {
+              "name": "Card-scheme agent programmes",
+              "items": [
+                {
+                  "name": "Mastercard Agent Pay",
+                  "logo": "assets/logos/mastercard-agent-pay.png"
+                },
+                {
+                  "name": "American Express ACE",
+                  "logo": "assets/logos/american-express-ace.png"
                 }
               ]
             },
@@ -1601,16 +1747,83 @@
           ]
         },
         {
+          "name": "Third-party agent verification",
+          "page": "pages/third-party-agent-verification.html",
+          "items": [
+            {
+              "name": "Web Bot Auth (IETF)",
+              "logo": "assets/logos/web-bot-auth-ietf.png"
+            },
+            {
+              "name": "Cloudflare",
+              "logo": "assets/logos/cloudflare.png"
+            },
+            {
+              "name": "Akamai",
+              "logo": "assets/logos/akamai.png"
+            },
+            {
+              "name": "DataDome",
+              "logo": "assets/logos/datadome.png"
+            },
+            {
+              "name": "HUMAN AgenticTrust",
+              "logo": "assets/logos/human-agentictrust.png"
+            }
+          ],
+          "breakdown": [
+            {
+              "name": "Signed-agent standards",
+              "items": [
+                {
+                  "name": "Web Bot Auth (IETF)",
+                  "logo": "assets/logos/web-bot-auth-ietf.png"
+                },
+                {
+                  "name": "TAP (Visa)",
+                  "logo": "assets/logos/tap-visa.png"
+                }
+              ]
+            },
+            {
+              "name": "Verification at the edge / CDN",
+              "items": [
+                {
+                  "name": "Cloudflare",
+                  "logo": "assets/logos/cloudflare.png"
+                },
+                {
+                  "name": "Akamai",
+                  "logo": "assets/logos/akamai.png"
+                }
+              ]
+            },
+            {
+              "name": "Agent trust & bot management",
+              "items": [
+                {
+                  "name": "DataDome",
+                  "logo": "assets/logos/datadome.png"
+                },
+                {
+                  "name": "HUMAN AgenticTrust",
+                  "logo": "assets/logos/human-agentictrust.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "Guardrails & red-teaming",
           "page": "pages/guardrails-red-teaming.html",
           "items": [
             {
-              "name": "Lakera",
-              "logo": "assets/logos/lakera.png"
+              "name": "Lakera (Check Point)",
+              "logo": "assets/logos/lakera-check-point.png"
             },
             {
-              "name": "CalypsoAI",
-              "logo": null
+              "name": "F5 AI Guardrails (CalypsoAI)",
+              "logo": "assets/logos/f5-ai-guardrails-calypsoai.png"
             },
             {
               "name": "HiddenLayer",
@@ -1621,8 +1834,8 @@
               "logo": "assets/logos/robust-intelligence-cisco.png"
             },
             {
-              "name": "Prompt Security",
-              "logo": "assets/logos/prompt-security.png"
+              "name": "Prompt Security (SentinelOne)",
+              "logo": "assets/logos/prompt-security-sentinelone.png"
             }
           ],
           "breakdown": [
@@ -1630,16 +1843,20 @@
               "name": "Runtime guardrails",
               "items": [
                 {
-                  "name": "Lakera",
-                  "logo": "assets/logos/lakera.png"
+                  "name": "Lakera (Check Point)",
+                  "logo": "assets/logos/lakera-check-point.png"
                 },
                 {
-                  "name": "CalypsoAI",
-                  "logo": null
+                  "name": "F5 AI Guardrails (CalypsoAI)",
+                  "logo": "assets/logos/f5-ai-guardrails-calypsoai.png"
                 },
                 {
-                  "name": "Prompt Security",
-                  "logo": "assets/logos/prompt-security.png"
+                  "name": "Prompt Security (SentinelOne)",
+                  "logo": "assets/logos/prompt-security-sentinelone.png"
+                },
+                {
+                  "name": "Zenity",
+                  "logo": "assets/logos/zenity.png"
                 }
               ]
             },
@@ -1670,10 +1887,6 @@
                 {
                   "name": "Guardrails AI",
                   "logo": "assets/logos/guardrails-ai.png"
-                },
-                {
-                  "name": "LLM Guard",
-                  "logo": "assets/logos/llm-guard.png"
                 }
               ]
             }
@@ -1784,6 +1997,23 @@
                   "logo": "assets/logos/ory.png"
                 }
               ]
+            },
+            {
+              "name": "Non-human & workload identity",
+              "items": [
+                {
+                  "name": "Astrix (Cisco)",
+                  "logo": "assets/logos/astrix-cisco.png"
+                },
+                {
+                  "name": "Aembit",
+                  "logo": "assets/logos/aembit.png"
+                },
+                {
+                  "name": "Keycard",
+                  "logo": "assets/logos/keycard.png"
+                }
+              ]
             }
           ]
         },
@@ -1791,6 +2021,10 @@
           "name": "Liability & insurance",
           "page": "pages/liability-insurance.html",
           "items": [
+            {
+              "name": "AIUC",
+              "logo": "assets/logos/aiuc.png"
+            },
             {
               "name": "Armilla AI",
               "logo": "assets/logos/armilla-ai.png"
@@ -1805,6 +2039,15 @@
             }
           ],
           "breakdown": [
+            {
+              "name": "Agent certification & insurance",
+              "items": [
+                {
+                  "name": "AIUC",
+                  "logo": "assets/logos/aiuc.png"
+                }
+              ]
+            },
             {
               "name": "AI performance warranty & cover",
               "items": [
@@ -1857,8 +2100,8 @@
               "logo": "assets/logos/meta.png"
             },
             {
-              "name": "xAI",
-              "logo": "assets/logos/xai.png"
+              "name": "SpaceX (formerly xAI)",
+              "logo": "assets/logos/spacex-formerly-xai.png"
             },
             {
               "name": "Mistral",
@@ -1878,8 +2121,8 @@
                   "logo": "assets/logos/openai.png"
                 },
                 {
-                  "name": "xAI",
-                  "logo": "assets/logos/xai.png"
+                  "name": "SpaceX (formerly xAI)",
+                  "logo": "assets/logos/spacex-formerly-xai.png"
                 }
               ]
             },
@@ -1916,6 +2159,10 @@
               "logo": "assets/logos/llama-meta.png"
             },
             {
+              "name": "Nemotron (Nvidia)",
+              "logo": "assets/logos/nemotron-nvidia.png"
+            },
+            {
               "name": "Qwen (Alibaba)",
               "logo": "assets/logos/qwen-alibaba.png"
             },
@@ -1937,6 +2184,14 @@
                   "logo": "assets/logos/llama-meta.png"
                 },
                 {
+                  "name": "Nemotron (Nvidia)",
+                  "logo": "assets/logos/nemotron-nvidia.png"
+                },
+                {
+                  "name": "Gemma (Google)",
+                  "logo": "assets/logos/gemma-google.png"
+                },
+                {
                   "name": "OLMo (AI2)",
                   "logo": "assets/logos/olmo-ai2.png"
                 }
@@ -1956,6 +2211,14 @@
                 {
                   "name": "Kimi (Moonshot)",
                   "logo": "assets/logos/kimi-moonshot.png"
+                },
+                {
+                  "name": "GLM (Z.ai)",
+                  "logo": "assets/logos/glm-z-ai.png"
+                },
+                {
+                  "name": "MiniMax",
+                  "logo": "assets/logos/minimax.png"
                 }
               ]
             },
@@ -1991,12 +2254,12 @@
               "logo": "assets/logos/amazon-bedrock.png"
             },
             {
-              "name": "Azure AI Foundry",
-              "logo": "assets/logos/azure-ai-foundry.png"
+              "name": "Microsoft Foundry",
+              "logo": "assets/logos/microsoft-foundry.png"
             },
             {
-              "name": "Vertex AI",
-              "logo": "assets/logos/vertex-ai.png"
+              "name": "Gemini Enterprise Agent Platform",
+              "logo": "assets/logos/gemini-enterprise-agent-platform.png"
             }
           ],
           "breakdown": [
@@ -2008,12 +2271,12 @@
                   "logo": "assets/logos/amazon-bedrock.png"
                 },
                 {
-                  "name": "Azure AI Foundry",
-                  "logo": "assets/logos/azure-ai-foundry.png"
+                  "name": "Microsoft Foundry",
+                  "logo": "assets/logos/microsoft-foundry.png"
                 },
                 {
-                  "name": "Vertex AI",
-                  "logo": "assets/logos/vertex-ai.png"
+                  "name": "Gemini Enterprise Agent Platform",
+                  "logo": "assets/logos/gemini-enterprise-agent-platform.png"
                 }
               ]
             },
@@ -2035,6 +2298,15 @@
                 {
                   "name": "Cerebras",
                   "logo": "assets/logos/cerebras.png"
+                }
+              ]
+            },
+            {
+              "name": "Model hubs",
+              "items": [
+                {
+                  "name": "Hugging Face",
+                  "logo": "assets/logos/hugging-face.png"
                 }
               ]
             }
