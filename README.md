@@ -20,7 +20,8 @@ This is a sketch, not a census. Each segment lists a handful of illustrative
 players, not every company in it, and a company often spans more than one
 box (a frontier lab shipping its own harness and consumer agent, a payments
 protocol vendor also doing identity). Inclusion is a judgement call made
-2026-11-09, not a ranking. Last full sweep of every entry: 2026-12-08. Where a
+2026-11-09, not a ranking. Last market sweep: 2026-12-08; changed entries
+were checked against sources, some unchanged ones only lightly. Where a
 company has been bought or a product renamed, the label shows the current name
 and owner; deals announced but not closed are left under the existing name.
 
