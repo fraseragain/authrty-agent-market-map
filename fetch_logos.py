@@ -302,6 +302,7 @@ DOMAINS = {
     "GLM (Z.ai)": "z.ai",
     "MiniMax": "minimax.io",
     "Hugging Face": "huggingface.co",
+    "Helicone (Experiential Labs)": "helicone.ai",
 }
 
 
