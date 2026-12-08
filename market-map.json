@@ -1237,6 +1237,10 @@
                 {
                   "name": "Arize (Dynatrace)",
                   "logo": "assets/logos/arize-dynatrace.png"
+                },
+                {
+                  "name": "Helicone (Experiential Labs)",
+                  "logo": "assets/logos/helicone-experiential-labs.png"
                 }
               ]
             },

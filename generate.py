@@ -196,7 +196,7 @@ LAYERS = [
                 "LangSmith", "Braintrust", "Arize (Dynatrace)", "Weights & Biases Weave",
                 "Langfuse (ClickHouse)",
             ], breakdown=[
-                sub("Agent / LLM observability", ["LangSmith", "Langfuse (ClickHouse)", "Arize (Dynatrace)"]),
+                sub("Agent / LLM observability", ["LangSmith", "Langfuse (ClickHouse)", "Arize (Dynatrace)", "Helicone (Experiential Labs)"]),
                 sub("Eval platforms", ["Braintrust", "Weights & Biases Weave"]),
             ]),
             seg("Memory, retrieval & data", [
