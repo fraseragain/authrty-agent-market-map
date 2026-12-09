@@ -295,7 +295,8 @@ LAYERS = [
             ], breakdown=[
                 sub("Enterprise IAM extending to agents", ["Okta (Cross App Access)", "Auth0", "Microsoft Entra Agent ID"]),
                 sub("Developer-first auth", ["WorkOS", "Clerk", "Ory"]),
-                sub("Non-human & workload identity", ["Astrix (Cisco)", "Aembit", "Keycard"]),
+                sub("Non-human & workload identity", ["Astrix (Cisco)", "Aembit", "Keycard", "Defakto"]),
+                sub("OAuth standards for agent access", ["Cross App Access / ID-JAG (IETF)", "WAG (IETF draft)"]),
             ]),
             seg("Liability & insurance", [
                 "AIUC", "Armilla AI", "Munich Re (aiSure)", "Chubb",
