@@ -2016,6 +2016,23 @@
                 {
                   "name": "Keycard",
                   "logo": "assets/logos/keycard.png"
+                },
+                {
+                  "name": "Defakto",
+                  "logo": "assets/logos/defakto.png"
+                }
+              ]
+            },
+            {
+              "name": "OAuth standards for agent access",
+              "items": [
+                {
+                  "name": "Cross App Access / ID-JAG (IETF)",
+                  "logo": "assets/logos/cross-app-access-id-jag-ietf.png"
+                },
+                {
+                  "name": "WAG (IETF draft)",
+                  "logo": "assets/logos/wag-ietf-draft.png"
                 }
               ]
             }
